@@ -3,7 +3,7 @@ import "./globals.css";
 
 export const metadata: Metadata = {
   title: "Qatar AI Sourcing",
-  description: "A local Next.js application starter.",
+  description: "A local sourcing marketplace prototype.",
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {

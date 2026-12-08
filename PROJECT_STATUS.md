@@ -1,10 +1,10 @@
 # Project Status
 
-**Status as of 2026-12-07**
+**Status as of 2026-12-08**
 
 ## Current development stage
 
-The local Next.js foundation is in place. The approved marketplace prototype scope has been documented, but application feature development has not started.
+Task 3 is complete: the local application now has a responsive dashboard shell and role-specific navigation previews. Detailed marketplace workflows have not been implemented.
 
 ## Completed
 
@@ -13,20 +13,24 @@ The local Next.js foundation is in place. The approved marketplace prototype sco
 - Kept the application free of database, AI, search, payment, and other service integrations.
 - Added project documentation: `README.md`, `PROJECT_REQUIREMENTS.md`, and `.github/copilot-instructions.md`.
 - Recorded the approved product scope in `PROJECT_REQUIREMENTS.md`.
-- The baseline passed `npm run lint` and `npm run build` when it was created.
+- Added a reusable responsive application shell with navy sidebar, top header, and the Qatar AI Sourcing platform name.
+- Added the simulated Buyer, Supplier, and Administrator role switcher. The current role is displayed, and the interface states that role switching is not authentication.
+- Added role-specific navigation based on the approved requirements, with explicit placeholders instead of detailed workflows.
+- Added a fictional, clearly labeled overview dashboard for each role.
+- `npm run lint` and `npm run build` pass.
+- Verified role switching, navigation placeholders, the mobile menu, and layouts at desktop and mobile widths in a local browser.
 
 ## Remaining
 
-- Begin implementing only the approved prototype workflows after the next task is selected.
-- Keep all role switching, supplier verification, catalogue, matching, RFQ, quotation, and subscription behavior simulated as specified in `PROJECT_REQUIREMENTS.md`.
-- Re-run lint and build checks when application code changes.
+- Implement approved workflows only when requested in a future task.
+- Keep role switching, supplier verification, catalogue, matching, RFQ, quotation, and subscription behavior simulated as specified in `PROJECT_REQUIREMENTS.md`.
 
 ## Next planned task
 
-No specific feature implementation sequence has been approved. The next step is to select and approve the first implementation task from the documented scope. Until then, do not add application features.
+No next development task is underway. Await the next task instruction; do not begin additional feature work.
 
 ## Known warnings and issues
 
 - During initial dependency installation, npm printed `ERESOLVE overriding peer dependency` warnings. Installation completed successfully, and npm reported zero vulnerabilities.
-- The initial scaffold uses the default Next.js landing page. No buyer, supplier, or administrator workflows are implemented yet.
-- Next.js displayed its optional anonymous telemetry notice during the initial build. No application analytics or external service integration has been added.
+- Navigation items currently open labeled placeholders. Detailed buyer, supplier, and administrator workflows remain unimplemented.
+- Next.js may display its optional anonymous telemetry notice during framework commands. No application analytics or external service integration has been added.
